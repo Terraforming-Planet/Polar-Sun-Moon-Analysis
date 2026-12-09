@@ -1,7 +1,34 @@
 {
-  "generatedUtc": "2026-12-08T15:59:28.259851Z",
+  "generatedUtc": "2026-12-09T01:42:44.492683Z",
   "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events?status=open&limit=200",
   "events": [
+    {
+      "id": "EONET_26968",
+      "title": "Tropical Cyclone 06B",
+      "categories": [
+        "Severe Storms"
+      ],
+      "closed": null,
+      "latestGeometry": {
+        "magnitudeValue": 45.0,
+        "magnitudeUnit": "kts",
+        "date": "2026-12-08T18:00:00Z",
+        "type": "Point",
+        "coordinates": [
+          79.6,
+          3.3
+        ]
+      },
+      "sources": [
+        {
+          "id": "JTWC",
+          "url": "https://www.metoc.navy.mil/jtwc/products/io0626.tcw"
+        }
+      ],
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+      "evidenceType": "event-catalogue",
+      "scientificLimit": "EONET is an event catalogue; it is not a direct measurement of severity, area, intensity, or current danger."
+    },
     {
       "id": "EONET_26868",
       "title": "Tropical Cyclone Xavier",
@@ -37,13 +64,13 @@
       ],
       "closed": null,
       "latestGeometry": {
-        "magnitudeValue": 120.0,
+        "magnitudeValue": 125.0,
         "magnitudeUnit": "kts",
-        "date": "2026-12-08T06:00:00Z",
+        "date": "2026-12-08T18:00:00Z",
         "type": "Point",
         "coordinates": [
-          81.2,
-          -6.5
+          80.4,
+          -6.9
         ]
       },
       "sources": [
@@ -5374,36 +5401,38 @@
       "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_23216",
       "evidenceType": "event-catalogue",
       "scientificLimit": "EONET is an event catalogue; it is not a direct measurement of severity, area, intensity, or current danger."
-    },
-    {
-      "id": "EONET_22801",
-      "title": "Wildfire Snake Mountain, Pushmataha, Oklahoma",
-      "categories": [
-        "Wildfires"
-      ],
-      "closed": null,
-      "latestGeometry": {
-        "magnitudeValue": 703.0,
-        "magnitudeUnit": "acres",
-        "date": "2026-08-14T10:05:00Z",
-        "type": "Point",
-        "coordinates": [
-          -95.1797222,
-          34.4830556
-        ]
-      },
-      "sources": [
-        {
-          "id": "IRWIN",
-          "url": "https://irwin.doi.gov/observer/incidents/2026-OKOKS-260835"
-        }
-      ],
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_22801",
-      "evidenceType": "event-catalogue",
-      "scientificLimit": "EONET is an event catalogue; it is not a direct measurement of severity, area, intensity, or current danger."
     }
   ],
   "features": [
+    {
+      "type": "Feature",
+      "id": "EONET_26968",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.6,
+          3.3
+        ]
+      },
+      "properties": {
+        "source": "NASA EONET",
+        "evidenceType": "event-catalogue",
+        "title": "Tropical Cyclone 06B",
+        "categories": [
+          "Severe Storms"
+        ],
+        "observationUtc": "2026-12-08T18:00:00Z",
+        "observation_time": "2026-12-08T18:00:00Z",
+        "eventUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+        "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26968",
+        "sources": [
+          {
+            "id": "JTWC",
+            "url": "https://www.metoc.navy.mil/jtwc/products/io0626.tcw"
+          }
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "EONET_26868",
@@ -5439,8 +5468,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          81.2,
-          -6.5
+          80.4,
+          -6.9
         ]
       },
       "properties": {
@@ -5450,8 +5479,8 @@
         "categories": [
           "Severe Storms"
         ],
-        "observationUtc": "2026-12-08T06:00:00Z",
-        "observation_time": "2026-12-08T06:00:00Z",
+        "observationUtc": "2026-12-08T18:00:00Z",
+        "observation_time": "2026-12-08T18:00:00Z",
         "eventUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
         "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
         "sources": [
@@ -11171,35 +11200,6 @@
           {
             "id": "IRWIN",
             "url": "https://irwin.doi.gov/observer/incidents/2026-WAOWF-260664"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "EONET_22801",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -95.1797222,
-          34.4830556
-        ]
-      },
-      "properties": {
-        "source": "NASA EONET",
-        "evidenceType": "event-catalogue",
-        "title": "Wildfire Snake Mountain, Pushmataha, Oklahoma",
-        "categories": [
-          "Wildfires"
-        ],
-        "observationUtc": "2026-08-14T10:05:00Z",
-        "observation_time": "2026-08-14T10:05:00Z",
-        "eventUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_22801",
-        "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_22801",
-        "sources": [
-          {
-            "id": "IRWIN",
-            "url": "https://irwin.doi.gov/observer/incidents/2026-OKOKS-260835"
           }
         ]
       }
