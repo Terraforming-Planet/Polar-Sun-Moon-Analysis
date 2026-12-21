@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-12-21T08:11:55.542404Z",
+  "generatedUtc": "2026-12-21T17:52:57.621226Z",
   "sourceUrl": "https://eonet.gsfc.nasa.gov/api/v3/events?status=open&limit=200",
   "events": [
     {
@@ -1349,33 +1349,6 @@
         }
       ],
       "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_25984",
-      "evidenceType": "event-catalogue",
-      "scientificLimit": "EONET is an event catalogue; it is not a direct measurement of severity, area, intensity, or current danger."
-    },
-    {
-      "id": "EONET_25990",
-      "title": "Iceberg B22K",
-      "categories": [
-        "Sea and Lake Ice"
-      ],
-      "closed": null,
-      "latestGeometry": {
-        "magnitudeValue": 19.62,
-        "magnitudeUnit": "NM^2",
-        "date": "2026-10-30T00:00:00Z",
-        "type": "Point",
-        "coordinates": [
-          163.35,
-          -69.76
-        ]
-      },
-      "sources": [
-        {
-          "id": "NATICE",
-          "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv"
-        }
-      ],
-      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_25990",
       "evidenceType": "event-catalogue",
       "scientificLimit": "EONET is an event catalogue; it is not a direct measurement of severity, area, intensity, or current danger."
     },
@@ -5401,6 +5374,33 @@
       "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_23230",
       "evidenceType": "event-catalogue",
       "scientificLimit": "EONET is an event catalogue; it is not a direct measurement of severity, area, intensity, or current danger."
+    },
+    {
+      "id": "EONET_23217",
+      "title": "Wildfire Salt Wells, Box Elder, Utah",
+      "categories": [
+        "Wildfires"
+      ],
+      "closed": null,
+      "latestGeometry": {
+        "magnitudeValue": 585.0,
+        "magnitudeUnit": "acres",
+        "date": "2026-08-21T07:53:00Z",
+        "type": "Point",
+        "coordinates": [
+          -112.677817,
+          41.80951
+        ]
+      },
+      "sources": [
+        {
+          "id": "IRWIN",
+          "url": "https://irwin.doi.gov/observer/incidents/2026-UTBRS-200631"
+        }
+      ],
+      "link": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_23217",
+      "evidenceType": "event-catalogue",
+      "scientificLimit": "EONET is an event catalogue; it is not a direct measurement of severity, area, intensity, or current danger."
     }
   ],
   "features": [
@@ -6850,35 +6850,6 @@
           {
             "id": "IRWIN",
             "url": "https://irwin.doi.gov/observer/incidents/2026-AZCOF-001612"
-          }
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "EONET_25990",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          163.35,
-          -69.76
-        ]
-      },
-      "properties": {
-        "source": "NASA EONET",
-        "evidenceType": "event-catalogue",
-        "title": "Iceberg B22K",
-        "categories": [
-          "Sea and Lake Ice"
-        ],
-        "observationUtc": "2026-10-30T00:00:00Z",
-        "observation_time": "2026-10-30T00:00:00Z",
-        "eventUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_25990",
-        "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_25990",
-        "sources": [
-          {
-            "id": "NATICE",
-            "url": "https://usicecenter.gov/pub/Iceberg_Tabular.csv"
           }
         ]
       }
@@ -11200,6 +11171,35 @@
           {
             "id": "IRWIN",
             "url": "https://irwin.doi.gov/observer/incidents/2026-OKANA-002546"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "EONET_23217",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.677817,
+          41.80951
+        ]
+      },
+      "properties": {
+        "source": "NASA EONET",
+        "evidenceType": "event-catalogue",
+        "title": "Wildfire Salt Wells, Box Elder, Utah",
+        "categories": [
+          "Wildfires"
+        ],
+        "observationUtc": "2026-08-21T07:53:00Z",
+        "observation_time": "2026-08-21T07:53:00Z",
+        "eventUrl": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_23217",
+        "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_23217",
+        "sources": [
+          {
+            "id": "IRWIN",
+            "url": "https://irwin.doi.gov/observer/incidents/2026-UTBRS-200631"
           }
         ]
       }
