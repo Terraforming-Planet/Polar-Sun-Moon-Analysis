@@ -1,16 +1,16 @@
 {
   "schema_version": "7.0",
   "project": "Terraforming Planet",
-  "generated_at": "2026-12-21T19:33:31.078799Z",
-  "event_count": 961,
+  "generated_at": "2026-12-22T01:51:04.218433Z",
+  "event_count": 975,
   "summary": {
-    "earthquake": 220,
-    "fire": 605,
-    "storm": 26,
+    "earthquake": 234,
+    "fire": 607,
     "volcano": 10,
     "ice": 2,
     "flood": 86,
     "landslide": 3,
+    "storm": 24,
     "other": 7,
     "transport_accident": 1,
     "industrial_accident": 1
@@ -19,7 +19,7 @@
     {
       "source": "USGS",
       "status": "ok",
-      "count": 211
+      "count": 225
     },
     {
       "source": "NASA EONET",
@@ -39,19 +39,963 @@
   ],
   "events": [
     {
-      "id": "usgs-aka2026zfirrz",
+      "id": "usgs-aka2026zfvhgl",
       "type": "earthquake",
-      "title": "M 4.1 - 91 km WNW of Elfin Cove, Alaska",
+      "title": "M 1.3 - 103 km S of McCarthy, Alaska",
       "severity": "low",
       "status": "automatic",
-      "latitude": 58.518,
-      "longitude": -137.779,
-      "observed_at": "2026-12-21T19:27:29.882000Z",
+      "latitude": 60.507,
+      "longitude": -142.907,
+      "observed_at": "2026-12-22T01:45:32.372000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfvhgl",
+      "metadata": {
+        "magnitude": 1.3,
+        "depth_km": 5
+      }
+    },
+    {
+      "id": "usgs-nc75481806",
+      "type": "earthquake",
+      "title": "M 0.9 - 6 km WNW of The Geysers, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 38.8018341064453,
+      "longitude": -122.816497802734,
+      "observed_at": "2026-12-22T01:40:24.090000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481806",
+      "metadata": {
+        "magnitude": 0.89,
+        "depth_km": 2.89000010490417
+      }
+    },
+    {
+      "id": "usgs-aka2026zfuyqr",
+      "type": "earthquake",
+      "title": "M 1.9 - 16 km WNW of Nikiski, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 60.742,
+      "longitude": -151.571,
+      "observed_at": "2026-12-22T01:35:33.067000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfuyqr",
+      "metadata": {
+        "magnitude": 1.9,
+        "depth_km": 75
+      }
+    },
+    {
+      "id": "usgs-nc75481796",
+      "type": "earthquake",
+      "title": "M 1.1 - 7 km N of Pinnacles, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 36.5943336486816,
+      "longitude": -121.131332397461,
+      "observed_at": "2026-12-22T01:32:30.590000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481796",
+      "metadata": {
+        "magnitude": 1.14,
+        "depth_km": 1.12999999523163
+      }
+    },
+    {
+      "id": "usgs-aka2026zfuoto",
+      "type": "earthquake",
+      "title": "M 2.0 - 57 km NNE of Petersville, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 62.995,
+      "longitude": -150.475,
+      "observed_at": "2026-12-22T01:24:11.584000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfuoto",
+      "metadata": {
+        "magnitude": 2,
+        "depth_km": 94.3
+      }
+    },
+    {
+      "id": "usgs-hv75087862",
+      "type": "earthquake",
+      "title": "M 1.8 - 34 km SE of Naalehu, Hawaii",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 18.8544998168945,
+      "longitude": -155.338500976562,
+      "observed_at": "2026-12-22T01:20:41.540000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087862",
+      "metadata": {
+        "magnitude": 1.81,
+        "depth_km": 16.6900005340576
+      }
+    },
+    {
+      "id": "usgs-aka2026zfukvz",
+      "type": "earthquake",
+      "title": "M 0.7 - 64 km WNW of Beluga, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 61.315,
+      "longitude": -152.224,
+      "observed_at": "2026-12-22T01:19:41.440000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfukvz",
+      "metadata": {
+        "magnitude": 0.7,
+        "depth_km": 5
+      }
+    },
+    {
+      "id": "usgs-us7000u7tf",
+      "type": "earthquake",
+      "title": "M 4.9 - 176 km SE of Vilyuchinsk, Russia",
+      "severity": "moderate",
+      "status": "reviewed",
+      "latitude": 51.8132,
+      "longitude": 160.2466,
+      "observed_at": "2026-12-22T01:16:19.029000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf",
+      "metadata": {
+        "magnitude": 4.9,
+        "depth_km": 23.278
+      }
+    },
+    {
+      "id": "usgs-ci41593192",
+      "type": "earthquake",
+      "title": "M 1.1 - 5 km SSW of Calimesa, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 33.9445,
+      "longitude": -117.06717,
+      "observed_at": "2026-12-22T01:01:46.560000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593192",
+      "metadata": {
+        "magnitude": 1.05,
+        "depth_km": 16.12
+      }
+    },
+    {
+      "id": "usgs-aka2026zftjtz",
+      "type": "earthquake",
+      "title": "M 1.1 - 49 km SE of Knik River, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 61.211,
+      "longitude": -148.136,
+      "observed_at": "2026-12-22T00:48:27.782000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zftjtz",
+      "metadata": {
+        "magnitude": 1.1,
+        "depth_km": 16.3
+      }
+    },
+    {
+      "id": "usgs-ci41593184",
+      "type": "earthquake",
+      "title": "M 1.6 - 5 km NNW of Boron, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 35.04167,
+      "longitude": -117.67467,
+      "observed_at": "2026-12-22T00:39:35.230000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593184",
+      "metadata": {
+        "magnitude": 1.6,
+        "depth_km": -0.72
+      }
+    },
+    {
+      "id": "usgs-aka2026zfsliz",
+      "type": "earthquake",
+      "title": "M 2.7 - 60 km S of Perryville, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 55.372,
+      "longitude": -159.26,
+      "observed_at": "2026-12-22T00:20:17.450000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfsliz",
+      "metadata": {
+        "magnitude": 2.7,
+        "depth_km": 3.7
+      }
+    },
+    {
+      "id": "usgs-uu80168446",
+      "type": "earthquake",
+      "title": "M 1.2 - 16 km WNW of Orangeville, Utah",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 39.3058333333333,
+      "longitude": -111.210833333333,
+      "observed_at": "2026-12-21T23:53:49.650000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168446",
+      "metadata": {
+        "magnitude": 1.2,
+        "depth_km": -1.7
+      }
+    },
+    {
+      "id": "usgs-aka2026zfrhne",
+      "type": "earthquake",
+      "title": "M 1.6 - 97 km E of McCarthy, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 61.605,
+      "longitude": -141.119,
+      "observed_at": "2026-12-21T23:45:53.065000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfrhne",
+      "metadata": {
+        "magnitude": 1.6,
+        "depth_km": 0.3
+      }
+    },
+    {
+      "id": "usgs-ci41593168",
+      "type": "earthquake",
+      "title": "M 1.1 - 12 km NE of Ridgecrest, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 35.68483,
+      "longitude": -117.568,
+      "observed_at": "2026-12-21T23:38:01.820000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593168",
+      "metadata": {
+        "magnitude": 1.05,
+        "depth_km": 2.2
+      }
+    },
+    {
+      "id": "usgs-nc75481766",
+      "type": "earthquake",
+      "title": "M 1.5 - 5 km ESE of Interlaken, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 36.935001373291,
+      "longitude": -121.686332702637,
+      "observed_at": "2026-12-21T23:37:03.030000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481766",
+      "metadata": {
+        "magnitude": 1.51,
+        "depth_km": 11.6700000762939
+      }
+    },
+    {
+      "id": "usgs-pr71542028",
+      "type": "earthquake",
+      "title": "M 2.6 - 4 km W of Hormigueros, Puerto Rico",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 18.1316666666667,
+      "longitude": -67.17,
+      "observed_at": "2026-12-21T23:25:50.820000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542028",
+      "metadata": {
+        "magnitude": 2.56,
+        "depth_km": 66.36
+      }
+    },
+    {
+      "id": "usgs-nc75481751",
+      "type": "earthquake",
+      "title": "M 0.8 - 10 km WNW of The Geysers, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 38.8253326416016,
+      "longitude": -122.851669311523,
+      "observed_at": "2026-12-21T23:17:27.690000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481751",
+      "metadata": {
+        "magnitude": 0.75,
+        "depth_km": 2.46000003814697
+      }
+    },
+    {
+      "id": "usgs-aka2026zfqbsz",
+      "type": "earthquake",
+      "title": "M 2.1 - 14 km WSW of Tyonek, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 61.016,
+      "longitude": -151.387,
+      "observed_at": "2026-12-21T23:09:15.012000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfqbsz",
+      "metadata": {
+        "magnitude": 2.1,
+        "depth_km": 68.4
+      }
+    },
+    {
+      "id": "usgs-nc75481741",
+      "type": "earthquake",
+      "title": "M 1.4 - 16 km SSE of Livermore, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 37.5455017089844,
+      "longitude": -121.726829528809,
+      "observed_at": "2026-12-21T23:06:16.880000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481741",
+      "metadata": {
+        "magnitude": 1.36,
+        "depth_km": 6.19999980926514
+      }
+    },
+    {
+      "id": "usgs-nc75481736",
+      "type": "earthquake",
+      "title": "M 1.0 - 8 km WNW of Cobb, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 38.8361663818359,
+      "longitude": -122.810333251953,
+      "observed_at": "2026-12-21T22:58:08.010000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481736",
+      "metadata": {
+        "magnitude": 1.03,
+        "depth_km": 1.96000003814697
+      }
+    },
+    {
+      "id": "usgs-aka2026zfonxb",
+      "type": "earthquake",
+      "title": "M 1.7 - 29 km E of Skwentna, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 61.974,
+      "longitude": -150.833,
+      "observed_at": "2026-12-21T22:23:16.782000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfonxb",
+      "metadata": {
+        "magnitude": 1.7,
+        "depth_km": 72
+      }
+    },
+    {
+      "id": "usgs-ci41593160",
+      "type": "earthquake",
+      "title": "M 1.4 - 9 km SSW of Anza, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 33.4855,
+      "longitude": -116.72033,
+      "observed_at": "2026-12-21T22:23:04.110000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593160",
+      "metadata": {
+        "magnitude": 1.44,
+        "depth_km": 27.24
+      }
+    },
+    {
+      "id": "usgs-aka2026zfohpi",
+      "type": "earthquake",
+      "title": "M 2.1 - 25 km S of Susitna, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 61.311,
+      "longitude": -150.498,
+      "observed_at": "2026-12-21T22:16:47.554000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfohpi",
+      "metadata": {
+        "magnitude": 2.1,
+        "depth_km": 46.4
+      }
+    },
+    {
+      "id": "usgs-aka2026zfocpo",
+      "type": "earthquake",
+      "title": "M 2.0 - 22 km ESE of Ninilchik, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 59.974,
+      "longitude": -151.304,
+      "observed_at": "2026-12-21T22:10:22.374000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfocpo",
+      "metadata": {
+        "magnitude": 2,
+        "depth_km": 14.7
+      }
+    },
+    {
+      "id": "usgs-nc75481731",
+      "type": "earthquake",
+      "title": "M 0.5 - 12 km NW of The Geysers, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 38.8488349914551,
+      "longitude": -122.852668762207,
+      "observed_at": "2026-12-21T22:01:15.220000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481731",
+      "metadata": {
+        "magnitude": 0.5,
+        "depth_km": 12.8000001907349
+      }
+    },
+    {
+      "id": "usgs-nc75481726",
+      "type": "earthquake",
+      "title": "M 0.8 - 8 km NW of The Geysers, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 38.833667755127,
+      "longitude": -122.815170288086,
+      "observed_at": "2026-12-21T21:57:59.380000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481726",
+      "metadata": {
+        "magnitude": 0.79,
+        "depth_km": 1.42999994754791
+      }
+    },
+    {
+      "id": "usgs-aka2026zfnqng",
+      "type": "earthquake",
+      "title": "M 1.6 - 61 km ESE of Denali Park, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 63.544,
+      "longitude": -147.74,
+      "observed_at": "2026-12-21T21:56:24.339000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfnqng",
+      "metadata": {
+        "magnitude": 1.6,
+        "depth_km": 5
+      }
+    },
+    {
+      "id": "usgs-aka2026zfnpwd",
+      "type": "earthquake",
+      "title": "M 1.6 - 60 km ESE of Denali Park, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 63.552,
+      "longitude": -147.766,
+      "observed_at": "2026-12-21T21:55:33.603000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfnpwd",
+      "metadata": {
+        "magnitude": 1.6,
+        "depth_km": 7.3
+      }
+    },
+    {
+      "id": "usgs-aka2026zfnfvl",
+      "type": "earthquake",
+      "title": "M 3.1 - 110 km S of Adak, Alaska",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 50.898,
+      "longitude": -176.356,
+      "observed_at": "2026-12-21T21:44:06.257000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfnfvl",
+      "metadata": {
+        "magnitude": 3.1,
+        "depth_km": 12.2
+      }
+    },
+    {
+      "id": "usgs-aka2026zfnfjk",
+      "type": "earthquake",
+      "title": "M 0.7 - 86 km W of Salamatof, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 60.591,
+      "longitude": -152.905,
+      "observed_at": "2026-12-21T21:43:27.718000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfnfjk",
+      "metadata": {
+        "magnitude": 0.7,
+        "depth_km": 9.9
+      }
+    },
+    {
+      "id": "usgs-aka2026zfndwy",
+      "type": "earthquake",
+      "title": "M 1.5 - 47 km W of Salamatof, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 60.699,
+      "longitude": -152.169,
+      "observed_at": "2026-12-21T21:41:42.611000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfndwy",
+      "metadata": {
+        "magnitude": 1.5,
+        "depth_km": 90.8
+      }
+    },
+    {
+      "id": "usgs-nc75481716",
+      "type": "earthquake",
+      "title": "M 0.3 - 10 km WNW of The Geysers, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 38.8226661682129,
+      "longitude": -122.853332519531,
+      "observed_at": "2026-12-21T21:41:40.420000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481716",
+      "metadata": {
+        "magnitude": 0.29,
+        "depth_km": 2.22000002861023
+      }
+    },
+    {
+      "id": "usgs-nc75481711",
+      "type": "earthquake",
+      "title": "M 0.8 - 10 km WNW of The Geysers, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 38.7970008850098,
+      "longitude": -122.872001647949,
+      "observed_at": "2026-12-21T21:40:20.450000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481711",
+      "metadata": {
+        "magnitude": 0.8,
+        "depth_km": 12.3100004196167
+      }
+    },
+    {
+      "id": "usgs-nc75481696",
+      "type": "earthquake",
+      "title": "M 0.9 - 10 km WNW of The Geysers, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 38.8219985961914,
+      "longitude": -122.856498718262,
+      "observed_at": "2026-12-21T21:31:29.730000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481696",
+      "metadata": {
+        "magnitude": 0.94,
+        "depth_km": 2.48000001907349
+      }
+    },
+    {
+      "id": "usgs-aka2026zfmuln",
+      "type": "earthquake",
+      "title": "M 2.0 - 51 km WNW of Nikiski, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 60.939,
+      "longitude": -152.081,
+      "observed_at": "2026-12-21T21:30:51.401000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmuln",
+      "metadata": {
+        "magnitude": 2,
+        "depth_km": 121.6
+      }
+    },
+    {
+      "id": "usgs-aka2026zfmslk",
+      "type": "earthquake",
+      "title": "M 2.1 - 12 km ESE of Whittier, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 60.741,
+      "longitude": -148.472,
+      "observed_at": "2026-12-21T21:28:34.320000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmslk",
+      "metadata": {
+        "magnitude": 2.1,
+        "depth_km": 11.7
+      }
+    },
+    {
+      "id": "usgs-aka2026zfmqnl",
+      "type": "earthquake",
+      "title": "M 1.7 - 40 km NE of Chase, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 62.681,
+      "longitude": -149.485,
+      "observed_at": "2026-12-21T21:26:20.539000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmqnl",
+      "metadata": {
+        "magnitude": 1.7,
+        "depth_km": 19
+      }
+    },
+    {
+      "id": "usgs-hv75087737",
+      "type": "earthquake",
+      "title": "M 1.8 - 4 km S of Pāhala, Hawaii",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 19.1638336181641,
+      "longitude": -155.47917175293,
+      "observed_at": "2026-12-21T21:20:09.140000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087737",
+      "metadata": {
+        "magnitude": 1.8,
+        "depth_km": 31.6800003051758
+      }
+    },
+    {
+      "id": "usgs-aka2026zfmdmd",
+      "type": "earthquake",
+      "title": "M 3.7 - 98 km SSW of Atka, Alaska",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 51.443,
+      "longitude": -174.948,
+      "observed_at": "2026-12-21T21:11:18.666000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmdmd",
+      "metadata": {
+        "magnitude": 3.7,
+        "depth_km": 12.9
+      }
+    },
+    {
+      "id": "usgs-aka2026zfmczm",
+      "type": "earthquake",
+      "title": "M 1.7 - 92 km NW of Yakutat, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 60.069,
+      "longitude": -141.009,
+      "observed_at": "2026-12-21T21:10:40.428000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmczm",
+      "metadata": {
+        "magnitude": 1.7,
+        "depth_km": 7
+      }
+    },
+    {
+      "id": "usgs-aka2026zfltxd",
+      "type": "earthquake",
+      "title": "M 1.7 - 34 km NNW of Beluga, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 61.408,
+      "longitude": -151.415,
+      "observed_at": "2026-12-21T21:00:15.812000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfltxd",
+      "metadata": {
+        "magnitude": 1.7,
+        "depth_km": 73
+      }
+    },
+    {
+      "id": "usgs-ci41593144",
+      "type": "earthquake",
+      "title": "M 2.3 - 20 km E of Boron, CA",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 35.01367,
+      "longitude": -117.43433,
+      "observed_at": "2026-12-21T20:59:35.050000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593144",
+      "metadata": {
+        "magnitude": 2.33,
+        "depth_km": 3.06
+      }
+    },
+    {
+      "id": "usgs-hv75087722",
+      "type": "earthquake",
+      "title": "M 2.5 - 5 km SSW of Pāhala, Hawaii",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 19.1508333333333,
+      "longitude": -155.493166666667,
+      "observed_at": "2026-12-21T20:56:39.050000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087722",
+      "metadata": {
+        "magnitude": 2.51,
+        "depth_km": 33.25
+      }
+    },
+    {
+      "id": "usgs-hv75087717",
+      "type": "earthquake",
+      "title": "M 2.3 - 6 km SSW of Pāhala, Hawaii",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 19.1493333333333,
+      "longitude": -155.493833333333,
+      "observed_at": "2026-12-21T20:56:04.240000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087717",
+      "metadata": {
+        "magnitude": 2.31,
+        "depth_km": 33.84
+      }
+    },
+    {
+      "id": "usgs-us7000u7qu",
+      "type": "earthquake",
+      "title": "M 5.5 - 54 km W of Atka, Alaska",
+      "severity": "moderate",
+      "status": "reviewed",
+      "latitude": 52.2169,
+      "longitude": -174.9995,
+      "observed_at": "2026-12-21T20:47:04.311000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu",
+      "metadata": {
+        "magnitude": 5.5,
+        "depth_km": 118.503
+      }
+    },
+    {
+      "id": "usgs-aka2026zflhha",
+      "type": "earthquake",
+      "title": "M 0.6 - 61 km WNW of Beluga, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 61.299,
+      "longitude": -152.173,
+      "observed_at": "2026-12-21T20:45:41.386000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zflhha",
+      "metadata": {
+        "magnitude": 0.6,
+        "depth_km": 4.1
+      }
+    },
+    {
+      "id": "usgs-hv75087712",
+      "type": "earthquake",
+      "title": "M 1.7 - 8 km SSW of Pāhala, Hawaii",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 19.1318340301514,
+      "longitude": -155.497833251953,
+      "observed_at": "2026-12-21T20:42:43.930000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087712",
+      "metadata": {
+        "magnitude": 1.72,
+        "depth_km": 31.0200004577637
+      }
+    },
+    {
+      "id": "usgs-ci41593136",
+      "type": "earthquake",
+      "title": "M 1.8 - 3 km NNE of San Jacinto, CA",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 33.80717,
+      "longitude": -116.9525,
+      "observed_at": "2026-12-21T20:38:12.480000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593136",
+      "metadata": {
+        "magnitude": 1.76,
+        "depth_km": 12.54
+      }
+    },
+    {
+      "id": "usgs-ci41593128",
+      "type": "earthquake",
+      "title": "M 1.9 - 14 km NE of Thousand Palms, CA",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 33.90583,
+      "longitude": -116.28233,
+      "observed_at": "2026-12-21T20:37:36.720000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593128",
+      "metadata": {
+        "magnitude": 1.93,
+        "depth_km": 8.37
+      }
+    },
+    {
+      "id": "usgs-aka2026zfkqvq",
+      "type": "earthquake",
+      "title": "M 1.8 - 12 km N of Susitna North, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 62.269,
+      "longitude": -149.887,
+      "observed_at": "2026-12-21T20:26:43.261000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfkqvq",
+      "metadata": {
+        "magnitude": 1.8,
+        "depth_km": 1.6
+      }
+    },
+    {
+      "id": "usgs-ci41593120",
+      "type": "earthquake",
+      "title": "M 1.2 - 3 km SW of Anza, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 33.53717,
+      "longitude": -116.704,
+      "observed_at": "2026-12-21T20:26:39.710000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593120",
+      "metadata": {
+        "magnitude": 1.24,
+        "depth_km": 5.97
+      }
+    },
+    {
+      "id": "usgs-nc75481681",
+      "type": "earthquake",
+      "title": "M 1.3 - 7 km W of Templeton, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 35.5519981384277,
+      "longitude": -120.785003662109,
+      "observed_at": "2026-12-21T20:25:41.510000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481681",
+      "metadata": {
+        "magnitude": 1.31,
+        "depth_km": 5.42000007629395
+      }
+    },
+    {
+      "id": "usgs-hv75087697",
+      "type": "earthquake",
+      "title": "M 1.9 - 5 km SW of Pāhala, Hawaii",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 19.1673333333333,
+      "longitude": -155.508166666667,
+      "observed_at": "2026-12-21T20:22:13.080000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087697",
+      "metadata": {
+        "magnitude": 1.88,
+        "depth_km": 33.83
+      }
+    },
+    {
+      "id": "usgs-us7000u7qc",
+      "type": "earthquake",
+      "title": "M 4.4 - 9 km WSW of Quebrada del Rosario, Panama",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 7.6776,
+      "longitude": -80.8167,
+      "observed_at": "2026-12-21T20:12:06.778000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qc",
+      "metadata": {
+        "magnitude": 4.4,
+        "depth_km": 10
+      }
+    },
+    {
+      "id": "usgs-nc75481676",
+      "type": "earthquake",
+      "title": "M 2.4 - 25 km NE of San Ardo, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 36.1510009765625,
+      "longitude": -120.676170349121,
+      "observed_at": "2026-12-21T20:05:29.080000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481676",
+      "metadata": {
+        "magnitude": 2.43,
+        "depth_km": 1.77999997138977
+      }
+    },
+    {
+      "id": "usgs-ci41593104",
+      "type": "earthquake",
+      "title": "M 1.1 - 4 km E of Palomar Observatory, CA",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 33.35083,
+      "longitude": -116.81967,
+      "observed_at": "2026-12-21T20:04:30.800000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593104",
+      "metadata": {
+        "magnitude": 1.06,
+        "depth_km": 6.63
+      }
+    },
+    {
+      "id": "usgs-aka2026zfjquu",
+      "type": "earthquake",
+      "title": "M 1.3 - 99 km S of Kokhanok, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 58.544,
+      "longitude": -154.67,
+      "observed_at": "2026-12-21T19:56:42.498000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfjquu",
+      "metadata": {
+        "magnitude": 1.3,
+        "depth_km": 5
+      }
+    },
+    {
+      "id": "usgs-aka2026zfixsh",
+      "type": "earthquake",
+      "title": "M 2.3 - 73 km ESE of Denali National Park, Alaska",
+      "severity": "low",
+      "status": "automatic",
+      "latitude": 63.249,
+      "longitude": -150.409,
+      "observed_at": "2026-12-21T19:35:00.944000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfixsh",
+      "metadata": {
+        "magnitude": 2.3,
+        "depth_km": 119.8
+      }
+    },
+    {
+      "id": "usgs-aka2026zfirrz",
+      "type": "earthquake",
+      "title": "M 4.2 - 89 km WNW of Elfin Cove, Alaska",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 58.571,
+      "longitude": -137.702,
+      "observed_at": "2026-12-21T19:27:30.289000Z",
       "source": "USGS",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfirrz",
       "metadata": {
-        "magnitude": 4.1,
-        "depth_km": 4.1
+        "magnitude": 4.2,
+        "depth_km": 5
       }
     },
     {
@@ -73,17 +1017,17 @@
     {
       "id": "usgs-hv75087647",
       "type": "earthquake",
-      "title": "M 1.9 - 14 km S of Volcano, Hawaii",
+      "title": "M 1.8 - 15 km S of Volcano, Hawaii",
       "severity": "low",
-      "status": "automatic",
-      "latitude": 19.3150005340576,
-      "longitude": -155.210662841797,
-      "observed_at": "2026-12-21T19:13:31.570000Z",
+      "status": "reviewed",
+      "latitude": 19.3086666666667,
+      "longitude": -155.2115,
+      "observed_at": "2026-12-21T19:13:31.200000Z",
       "source": "USGS",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087647",
       "metadata": {
-        "magnitude": 1.85,
-        "depth_km": 1.35000002384186
+        "magnitude": 1.78,
+        "depth_km": 0.47
       }
     },
     {
@@ -361,17 +1305,17 @@
     {
       "id": "usgs-ci41593088",
       "type": "earthquake",
-      "title": "M 1.1 - 9 km W of Lakeland Village, CA",
+      "title": "M 0.7 - 6 km ENE of Anza, CA",
       "severity": "low",
-      "status": "automatic",
-      "latitude": 33.65033,
-      "longitude": -117.43916,
-      "observed_at": "2026-12-21T17:29:52.630000Z",
+      "status": "reviewed",
+      "latitude": 33.56683,
+      "longitude": -116.60733,
+      "observed_at": "2026-12-21T17:29:50.440000Z",
       "source": "USGS",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593088",
       "metadata": {
-        "magnitude": 1.1,
-        "depth_km": 28.55
+        "magnitude": 0.72,
+        "depth_km": 12.51
       }
     },
     {
@@ -420,6 +1364,22 @@
       "metadata": {
         "magnitude": 1.01,
         "depth_km": 0.579999983310699
+      }
+    },
+    {
+      "id": "usgs-us7000u7nf",
+      "type": "earthquake",
+      "title": "M 4.6 - 136 km S of Dampit, Indonesia",
+      "severity": "moderate",
+      "status": "reviewed",
+      "latitude": -9.4352,
+      "longitude": 112.8761,
+      "observed_at": "2026-12-21T16:56:42.307000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf",
+      "metadata": {
+        "magnitude": 4.6,
+        "depth_km": 35
       }
     },
     {
@@ -571,15 +1531,15 @@
       "type": "earthquake",
       "title": "M 0.3 - 4 km WSW of Anza, CA",
       "severity": "low",
-      "status": "automatic",
-      "latitude": 33.53667,
-      "longitude": -116.71183,
-      "observed_at": "2026-12-21T16:08:38.480000Z",
+      "status": "reviewed",
+      "latitude": 33.536,
+      "longitude": -116.70983,
+      "observed_at": "2026-12-21T16:08:38.490000Z",
       "source": "USGS",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41593072",
       "metadata": {
-        "magnitude": 0.25,
-        "depth_km": 6.38
+        "magnitude": 0.31,
+        "depth_km": 5.78
       }
     },
     {
@@ -663,11 +1623,27 @@
       }
     },
     {
+      "id": "usgs-av94559458",
+      "type": "earthquake",
+      "title": "M 2.2 - 155 km W of Adak, Alaska",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 51.7921666666667,
+      "longitude": -178.885666666667,
+      "observed_at": "2026-12-21T15:06:24Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94559458",
+      "metadata": {
+        "magnitude": 2.19,
+        "depth_km": 5.96
+      }
+    },
+    {
       "id": "usgs-ci41593056",
       "type": "earthquake",
       "title": "M 1.1 - 6 km NW of San Jacinto, CA",
       "severity": "low",
-      "status": "automatic",
+      "status": "reviewed",
       "latitude": 33.82417,
       "longitude": -117.0095,
       "observed_at": "2026-12-21T15:03:08Z",
@@ -820,6 +1796,22 @@
       "metadata": {
         "magnitude": 3.1,
         "depth_km": 82.7
+      }
+    },
+    {
+      "id": "usgs-pr71542013",
+      "type": "earthquake",
+      "title": "M 1.6 - 6 km SW of Guánica, Puerto Rico",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 17.925,
+      "longitude": -66.9515,
+      "observed_at": "2026-12-21T14:03:21.860000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542013",
+      "metadata": {
+        "magnitude": 1.58,
+        "depth_km": 14.77
       }
     },
     {
@@ -1049,17 +2041,17 @@
     {
       "id": "usgs-hv75087482",
       "type": "earthquake",
-      "title": "M 2.2 - 6 km SW of Pāhala, Hawaii",
+      "title": "M 2.1 - 5 km SW of Pāhala, Hawaii",
       "severity": "low",
-      "status": "automatic",
-      "latitude": 19.1638336181641,
-      "longitude": -155.518661499023,
-      "observed_at": "2026-12-21T12:00:59.830000Z",
+      "status": "reviewed",
+      "latitude": 19.1621666666667,
+      "longitude": -155.5145,
+      "observed_at": "2026-12-21T12:00:59.780000Z",
       "source": "USGS",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087482",
       "metadata": {
-        "magnitude": 2.19,
-        "depth_km": 32.3400001525879
+        "magnitude": 2.06,
+        "depth_km": 33.7
       }
     },
     {
@@ -1172,6 +2164,22 @@
       "metadata": {
         "magnitude": 1.22,
         "depth_km": 0.930000007152557
+      }
+    },
+    {
+      "id": "usgs-hv75087472",
+      "type": "earthquake",
+      "title": "M 1.9 - 17 km SE of Pāhala, Hawaii",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 19.076,
+      "longitude": -155.372833333333,
+      "observed_at": "2026-12-21T11:34:46.320000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087472",
+      "metadata": {
+        "magnitude": 1.85,
+        "depth_km": 41.88
       }
     },
     {
@@ -1399,6 +2407,22 @@
       }
     },
     {
+      "id": "usgs-hv75087452",
+      "type": "earthquake",
+      "title": "M 2.0 - 5 km SW of Pāhala, Hawaii",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 19.1681666666667,
+      "longitude": -155.511166666667,
+      "observed_at": "2026-12-21T09:55:47.700000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087452",
+      "metadata": {
+        "magnitude": 1.95,
+        "depth_km": 33.6
+      }
+    },
+    {
       "id": "usgs-ci41593008",
       "type": "earthquake",
       "title": "M 0.7 - 8 km NE of Banning, CA",
@@ -1492,6 +2516,22 @@
       "metadata": {
         "magnitude": 1.9,
         "depth_km": 59.6
+      }
+    },
+    {
+      "id": "usgs-av94558943",
+      "type": "earthquake",
+      "title": "M 0.8 - 155 km W of Adak, Alaska",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 51.7925,
+      "longitude": -178.8915,
+      "observed_at": "2026-12-21T09:00:03.290000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94558943",
+      "metadata": {
+        "magnitude": 0.77,
+        "depth_km": 4.39
       }
     },
     {
@@ -1591,6 +2631,22 @@
       }
     },
     {
+      "id": "usgs-av94558903",
+      "type": "earthquake",
+      "title": "M 1.5 - 155 km W of Adak, Alaska",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 51.7918333333333,
+      "longitude": -178.887,
+      "observed_at": "2026-12-21T08:28:45.920000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94558903",
+      "metadata": {
+        "magnitude": 1.51,
+        "depth_km": 4.98
+      }
+    },
+    {
       "id": "usgs-aka2026zemhzn",
       "type": "earthquake",
       "title": "M 2.8 - 7 km S of Houston, Alaska",
@@ -1607,6 +2663,22 @@
       }
     },
     {
+      "id": "usgs-av94558888",
+      "type": "earthquake",
+      "title": "M 0.9 - 13 km NNE of Atka, Alaska",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 52.3103333333333,
+      "longitude": -174.136,
+      "observed_at": "2026-12-21T08:15:53.570000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94558888",
+      "metadata": {
+        "magnitude": 0.87,
+        "depth_km": 8.38
+      }
+    },
+    {
       "id": "usgs-aka2026zemgzb",
       "type": "earthquake",
       "title": "M 1.1 - 65 km WNW of Beluga, Alaska",
@@ -1620,6 +2692,38 @@
       "metadata": {
         "magnitude": 1.1,
         "depth_km": 5
+      }
+    },
+    {
+      "id": "usgs-av94558883",
+      "type": "earthquake",
+      "title": "M 1.1 - 12 km NNE of Atka, Alaska",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 52.3028333333333,
+      "longitude": -174.165666666667,
+      "observed_at": "2026-12-21T08:14:32.930000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94558883",
+      "metadata": {
+        "magnitude": 1.06,
+        "depth_km": 4.8
+      }
+    },
+    {
+      "id": "usgs-av94558878",
+      "type": "earthquake",
+      "title": "M 1.6 - 155 km W of Adak, Alaska",
+      "severity": "low",
+      "status": "reviewed",
+      "latitude": 51.7913333333333,
+      "longitude": -178.883333333333,
+      "observed_at": "2026-12-21T08:13:34.300000Z",
+      "source": "USGS",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94558878",
+      "metadata": {
+        "magnitude": 1.55,
+        "depth_km": 4.46
       }
     },
     {
@@ -2473,17 +3577,17 @@
     {
       "id": "usgs-ci41592896",
       "type": "earthquake",
-      "title": "M 1.5 - 1 km ESE of Santa Fe Springs, CA",
+      "title": "M 1.7 - 2 km SE of Santa Fe Springs, CA",
       "severity": "low",
-      "status": "automatic",
-      "latitude": 33.94217,
-      "longitude": -118.07267,
-      "observed_at": "2026-12-21T03:01:06.590000Z",
+      "status": "reviewed",
+      "latitude": 33.9375,
+      "longitude": -118.07017,
+      "observed_at": "2026-12-21T03:01:06.510000Z",
       "source": "USGS",
       "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592896",
       "metadata": {
-        "magnitude": 1.54,
-        "depth_km": 15.22
+        "magnitude": 1.68,
+        "depth_km": 15.73
       }
     },
     {
@@ -2535,883 +3639,25 @@
       }
     },
     {
-      "id": "usgs-uu80168121",
-      "type": "earthquake",
-      "title": "M 2.1 - 12 km NE of Hildale, Utah",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 37.072,
-      "longitude": -112.856666666667,
-      "observed_at": "2026-12-21T01:49:28.490000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168121",
-      "metadata": {
-        "magnitude": 2.06,
-        "depth_km": 8.72
-      }
-    },
-    {
-      "id": "usgs-us7000u7ir",
-      "type": "earthquake",
-      "title": "M 4.9 - 132 km NW of Neiafu, Tonga",
+      "id": "eonet-EONET_27375",
+      "type": "fire",
+      "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
       "severity": "moderate",
-      "status": "reviewed",
-      "latitude": -17.842,
-      "longitude": -174.9116,
-      "observed_at": "2026-12-21T01:48:45.915000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ir",
+      "status": "open",
+      "latitude": 31.12416667,
+      "longitude": -93.79166667,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.79166667,
+          31.12416667
+        ]
+      },
+      "observed_at": "2026-12-19T11:11:00Z",
+      "source": "NASA EONET",
+      "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27375",
       "metadata": {
-        "magnitude": 4.9,
-        "depth_km": 205.106
-      }
-    },
-    {
-      "id": "usgs-ci41592888",
-      "type": "earthquake",
-      "title": "M 1.2 - 3 km NE of Colton, CA",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 34.0955,
-      "longitude": -117.292,
-      "observed_at": "2026-12-21T01:24:22.420000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592888",
-      "metadata": {
-        "magnitude": 1.15,
-        "depth_km": 14.18
-      }
-    },
-    {
-      "id": "usgs-us7000u7ip",
-      "type": "earthquake",
-      "title": "M 3.2 - 105 km SE of Atka, Alaska",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 51.5724,
-      "longitude": -173.0413,
-      "observed_at": "2026-12-21T01:22:59.375000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ip",
-      "metadata": {
-        "magnitude": 3.2,
-        "depth_km": 35
-      }
-    },
-    {
-      "id": "usgs-ci41592880",
-      "type": "earthquake",
-      "title": "M 1.2 - 4 km W of Lake Elsinore, CA",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 33.669,
-      "longitude": -117.36867,
-      "observed_at": "2026-12-21T01:22:56.730000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592880",
-      "metadata": {
-        "magnitude": 1.24,
-        "depth_km": 10.71
-      }
-    },
-    {
-      "id": "usgs-us7000u7in",
-      "type": "earthquake",
-      "title": "M 4.4 - 16 km SE of Aktash, Russia",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 50.2156,
-      "longitude": 87.9249,
-      "observed_at": "2026-12-21T01:19:39.238000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7in",
-      "metadata": {
-        "magnitude": 4.4,
-        "depth_km": 10
-      }
-    },
-    {
-      "id": "usgs-hv75087332",
-      "type": "earthquake",
-      "title": "M 2.2 - 7 km SSW of Pāhala, Hawaii",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 19.1438331604004,
-      "longitude": -155.514007568359,
-      "observed_at": "2026-12-21T01:11:48.060000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087332",
-      "metadata": {
-        "magnitude": 2.22,
-        "depth_km": 32.3400001525879
-      }
-    },
-    {
-      "id": "usgs-aka2026zdyakz",
-      "type": "earthquake",
-      "title": "M 2.0 - 9 km S of Point Possession, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 60.839,
-      "longitude": -150.672,
-      "observed_at": "2026-12-21T01:08:13.269000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdyakz",
-      "metadata": {
-        "magnitude": 2,
-        "depth_km": 46.7
-      }
-    },
-    {
-      "id": "usgs-aka2026zdxqvb",
-      "type": "earthquake",
-      "title": "M 2.9 - 106 km SE of Perryville, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 55.238,
-      "longitude": -157.944,
-      "observed_at": "2026-12-21T00:58:24.535000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdxqvb",
-      "metadata": {
-        "magnitude": 2.9,
-        "depth_km": 5
-      }
-    },
-    {
-      "id": "usgs-nc75481396",
-      "type": "earthquake",
-      "title": "M 1.1 - 3 km E of Windsor, CA",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 38.5443344116211,
-      "longitude": -122.783996582031,
-      "observed_at": "2026-12-21T00:56:50.670000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481396",
-      "metadata": {
-        "magnitude": 1.11,
-        "depth_km": 4.78999996185303
-      }
-    },
-    {
-      "id": "usgs-pr71541993",
-      "type": "earthquake",
-      "title": "M 2.6 - 3 km N of Quebradillas, Puerto Rico",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 18.5071666666667,
-      "longitude": -66.9428333333333,
-      "observed_at": "2026-12-21T00:56:43.350000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541993",
-      "metadata": {
-        "magnitude": 2.6,
-        "depth_km": 16.2
-      }
-    },
-    {
-      "id": "usgs-aka2026zdxgsz",
-      "type": "earthquake",
-      "title": "M 3.9 - 131 km SE of Perryville, Alaska",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 55.074,
-      "longitude": -157.676,
-      "observed_at": "2026-12-21T00:45:58.498000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdxgsz",
-      "metadata": {
-        "magnitude": 3.9,
-        "depth_km": 5
-      }
-    },
-    {
-      "id": "usgs-aka2026zdxbyu",
-      "type": "earthquake",
-      "title": "M 2.1 - 24 km NNW of Ivanof Bay, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 56.096,
-      "longitude": -159.683,
-      "observed_at": "2026-12-21T00:40:11.977000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdxbyu",
-      "metadata": {
-        "magnitude": 2.1,
-        "depth_km": 106.4
-      }
-    },
-    {
-      "id": "usgs-ci41592864",
-      "type": "earthquake",
-      "title": "M 1.5 - 5 km NW of Boron, CA",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 35.0335,
-      "longitude": -117.68617,
-      "observed_at": "2026-12-21T00:16:44.280000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592864",
-      "metadata": {
-        "magnitude": 1.48,
-        "depth_km": -0.76
-      }
-    },
-    {
-      "id": "usgs-tx2026yzvimh",
-      "type": "earthquake",
-      "title": "M 1.7 - 5 km SSW of Shiner, Texas",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 29.382,
-      "longitude": -97.2,
-      "observed_at": "2026-12-21T00:08:10.573000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026yzvimh",
-      "metadata": {
-        "magnitude": 1.7,
-        "depth_km": 6.0172
-      }
-    },
-    {
-      "id": "usgs-aka2026zdvzlb",
-      "type": "earthquake",
-      "title": "M 1.2 - 90 km WNW of Karluk, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 57.785,
-      "longitude": -155.916,
-      "observed_at": "2026-12-21T00:07:12.099000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdvzlb",
-      "metadata": {
-        "magnitude": 1.2,
-        "depth_km": 96
-      }
-    },
-    {
-      "id": "usgs-us7000u7ic",
-      "type": "earthquake",
-      "title": "M 4.8 - 150 km NW of Puerto Villamil, Ecuador",
-      "severity": "moderate",
-      "status": "reviewed",
-      "latitude": -0.0743,
-      "longitude": -92.0008,
-      "observed_at": "2026-12-21T00:06:19.742000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ic",
-      "metadata": {
-        "magnitude": 4.8,
-        "depth_km": 10
-      }
-    },
-    {
-      "id": "usgs-aka2026zdvynp",
-      "type": "earthquake",
-      "title": "M 2.4 - 31 km NE of Manley Hot Springs, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 65.172,
-      "longitude": -150.108,
-      "observed_at": "2026-12-21T00:06:08.692000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdvynp",
-      "metadata": {
-        "magnitude": 2.4,
-        "depth_km": 15
-      }
-    },
-    {
-      "id": "usgs-nc75481386",
-      "type": "earthquake",
-      "title": "M 1.4 - 4 km SSW of San Juan Bautista, CA",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 36.8148345947266,
-      "longitude": -121.550331115723,
-      "observed_at": "2026-12-21T00:05:37.590000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481386",
-      "metadata": {
-        "magnitude": 1.41,
-        "depth_km": 6.69999980926514
-      }
-    },
-    {
-      "id": "usgs-nc75481381",
-      "type": "earthquake",
-      "title": "M 2.4 - 13 km SE of Sunol, CA",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 37.5241661071777,
-      "longitude": -121.786003112793,
-      "observed_at": "2026-12-20T23:56:11.340000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481381",
-      "metadata": {
-        "magnitude": 2.39,
-        "depth_km": 2.69000005722046
-      }
-    },
-    {
-      "id": "usgs-aka2026zdvjwa",
-      "type": "earthquake",
-      "title": "M 2.1 - 59 km NNE of Petersville, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 62.984,
-      "longitude": -150.272,
-      "observed_at": "2026-12-20T23:49:14.324000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdvjwa",
-      "metadata": {
-        "magnitude": 2.1,
-        "depth_km": 7.7
-      }
-    },
-    {
-      "id": "usgs-nc75481371",
-      "type": "earthquake",
-      "title": "M 0.7 - 7 km NW of The Geysers, CA",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 38.8250007629395,
-      "longitude": -122.81266784668,
-      "observed_at": "2026-12-20T23:42:10.430000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481371",
-      "metadata": {
-        "magnitude": 0.65,
-        "depth_km": 2.52999997138977
-      }
-    },
-    {
-      "id": "usgs-hv75087277",
-      "type": "earthquake",
-      "title": "M 2.3 - 16 km SE of Waimea, Hawaii",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 19.9300003051758,
-      "longitude": -155.554992675781,
-      "observed_at": "2026-12-20T23:35:48.840000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087277",
-      "metadata": {
-        "magnitude": 2.33,
-        "depth_km": 16.0900001525879
-      }
-    },
-    {
-      "id": "usgs-ci41592856",
-      "type": "earthquake",
-      "title": "M 2.0 - 6 km WSW of Hermosa Beach, CA",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 33.84667,
-      "longitude": -118.457,
-      "observed_at": "2026-12-20T23:34:30.610000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592856",
-      "metadata": {
-        "magnitude": 1.96,
-        "depth_km": 14.5
-      }
-    },
-    {
-      "id": "usgs-aka2026zdtvpg",
-      "type": "earthquake",
-      "title": "M 2.1 - 90 km WSW of Karluk, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 57.229,
-      "longitude": -155.815,
-      "observed_at": "2026-12-20T23:02:48.917000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdtvpg",
-      "metadata": {
-        "magnitude": 2.1,
-        "depth_km": 63.3
-      }
-    },
-    {
-      "id": "usgs-nc75481361",
-      "type": "earthquake",
-      "title": "M 2.4 - 10 km WSW of Williams, CA",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 39.1203346252441,
-      "longitude": -122.250831604004,
-      "observed_at": "2026-12-20T22:57:26.140000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481361",
-      "metadata": {
-        "magnitude": 2.4,
-        "depth_km": 25
-      }
-    },
-    {
-      "id": "usgs-aka2026zdtqth",
-      "type": "earthquake",
-      "title": "M 2.3 - 56 km ENE of Pedro Bay, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 59.891,
-      "longitude": -153.122,
-      "observed_at": "2026-12-20T22:57:18.913000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdtqth",
-      "metadata": {
-        "magnitude": 2.3,
-        "depth_km": 145
-      }
-    },
-    {
-      "id": "usgs-us7000u7hy",
-      "type": "earthquake",
-      "title": "M 4.4 - Banda Sea",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": -6.429,
-      "longitude": 129.1208,
-      "observed_at": "2026-12-20T22:33:45.790000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7hy",
-      "metadata": {
-        "magnitude": 4.4,
-        "depth_km": 198.638
-      }
-    },
-    {
-      "id": "usgs-ci41592848",
-      "type": "earthquake",
-      "title": "M 2.4 - 14 km WSW of Rosedale, CA",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 35.34483,
-      "longitude": -119.287,
-      "observed_at": "2026-12-20T22:24:23.530000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592848",
-      "metadata": {
-        "magnitude": 2.42,
-        "depth_km": 21.84
-      }
-    },
-    {
-      "id": "usgs-nc75481351",
-      "type": "earthquake",
-      "title": "M 2.4 - 10 km WNW of The Geysers, CA",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 38.828498840332,
-      "longitude": -122.855834960938,
-      "observed_at": "2026-12-20T22:24:20.030000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481351",
-      "metadata": {
-        "magnitude": 2.38,
-        "depth_km": 2.60999989509583
-      }
-    },
-    {
-      "id": "usgs-uw714150992",
-      "type": "earthquake",
-      "title": "M 2.1 Explosion - 10 km S of Princeton, Canada",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 49.3661666666667,
-      "longitude": -120.515166666667,
-      "observed_at": "2026-12-20T22:17:12.090000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/uw714150992",
-      "metadata": {
-        "magnitude": 2.12,
-        "depth_km": -0.36
-      }
-    },
-    {
-      "id": "usgs-ci41592840",
-      "type": "earthquake",
-      "title": "M 1.1 - 8 km W of Big Bear Lake, CA",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 34.24767,
-      "longitude": -116.9935,
-      "observed_at": "2026-12-20T22:13:17.160000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592840",
-      "metadata": {
-        "magnitude": 1.06,
-        "depth_km": 3.89
-      }
-    },
-    {
-      "id": "usgs-ci41592832",
-      "type": "earthquake",
-      "title": "M 0.9 - 8 km W of Big Bear Lake, CA",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 34.248,
-      "longitude": -116.9955,
-      "observed_at": "2026-12-20T22:12:54.490000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592832",
-      "metadata": {
-        "magnitude": 0.94,
-        "depth_km": 3.9
-      }
-    },
-    {
-      "id": "usgs-mb90221743",
-      "type": "earthquake",
-      "title": "M 1.9 - 1 km NNW of Happys Inn, Montana",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 48.0983333333333,
-      "longitude": -115.149333333333,
-      "observed_at": "2026-12-20T22:04:47.640000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/mb90221743",
-      "metadata": {
-        "magnitude": 1.91,
-        "depth_km": 4.06
-      }
-    },
-    {
-      "id": "usgs-nc75481336",
-      "type": "earthquake",
-      "title": "M 0.5 - 11 km WNW of The Geysers, CA",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 38.8250007629395,
-      "longitude": -122.865997314453,
-      "observed_at": "2026-12-20T21:58:55.770000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481336",
-      "metadata": {
-        "magnitude": 0.52,
-        "depth_km": 4.1399998664856
-      }
-    },
-    {
-      "id": "usgs-aka2026zdrdbk",
-      "type": "earthquake",
-      "title": "M 1.8 - 29 km WSW of Susitna, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 61.491,
-      "longitude": -151.055,
-      "observed_at": "2026-12-20T21:41:28.716000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdrdbk",
-      "metadata": {
-        "magnitude": 1.8,
-        "depth_km": 63.7
-      }
-    },
-    {
-      "id": "usgs-av94558088",
-      "type": "earthquake",
-      "title": "M -0.7 - 58 km WNW of Beluga, Alaska",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 61.337,
-      "longitude": -152.099333333333,
-      "observed_at": "2026-12-20T21:36:52.560000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/av94558088",
-      "metadata": {
-        "magnitude": -0.68,
-        "depth_km": -3.17
-      }
-    },
-    {
-      "id": "usgs-nc75481331",
-      "type": "earthquake",
-      "title": "M 1.4 - 8 km NW of The Geysers, CA",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 38.8334999084473,
-      "longitude": -122.817665100098,
-      "observed_at": "2026-12-20T21:28:17.190000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481331",
-      "metadata": {
-        "magnitude": 1.39,
-        "depth_km": 2.02999997138977
-      }
-    },
-    {
-      "id": "usgs-nc75481321",
-      "type": "earthquake",
-      "title": "M 0.6 - 9 km NW of The Geysers, CA",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 38.8240013122559,
-      "longitude": -122.845336914062,
-      "observed_at": "2026-12-20T21:21:27.480000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481321",
-      "metadata": {
-        "magnitude": 0.63,
-        "depth_km": 2.45000004768372
-      }
-    },
-    {
-      "id": "usgs-aka2026zdqbpq",
-      "type": "earthquake",
-      "title": "M 0.9 - 85 km NW of Karluk, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 58.183,
-      "longitude": -155.317,
-      "observed_at": "2026-12-20T21:09:47.598000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdqbpq",
-      "metadata": {
-        "magnitude": 0.9,
-        "depth_km": 5
-      }
-    },
-    {
-      "id": "usgs-aka2026zdqacz",
-      "type": "earthquake",
-      "title": "M 1.6 - 38 km ENE of Pedro Bay, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 59.88,
-      "longitude": -153.444,
-      "observed_at": "2026-12-20T21:08:04.764000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdqacz",
-      "metadata": {
-        "magnitude": 1.6,
-        "depth_km": 136.6
-      }
-    },
-    {
-      "id": "usgs-aka2026zdpwzg",
-      "type": "earthquake",
-      "title": "M 3.4 - 26 km S of Denali National Park, Alaska",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 63.305,
-      "longitude": -151.623,
-      "observed_at": "2026-12-20T21:04:26.445000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdpwzg",
-      "metadata": {
-        "magnitude": 3.4,
-        "depth_km": 5
-      }
-    },
-    {
-      "id": "usgs-nc75481311",
-      "type": "earthquake",
-      "title": "M 2.0 - 4 km NNW of Pinnacles, CA",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 36.5668334960938,
-      "longitude": -121.157333374023,
-      "observed_at": "2026-12-20T21:04:25.760000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481311",
-      "metadata": {
-        "magnitude": 2.02,
-        "depth_km": 3.95000004768372
-      }
-    },
-    {
-      "id": "usgs-aka2026zdpkwc",
-      "type": "earthquake",
-      "title": "M 2.4 - 85 km N of Aleneva, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 58.816,
-      "longitude": -153.148,
-      "observed_at": "2026-12-20T20:50:45.305000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdpkwc",
-      "metadata": {
-        "magnitude": 2.4,
-        "depth_km": 64.9
-      }
-    },
-    {
-      "id": "usgs-us7000u7h9",
-      "type": "earthquake",
-      "title": "M 4.3 - 94 km E of Ollagüe, Chile",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": -21.2464,
-      "longitude": -67.3412,
-      "observed_at": "2026-12-20T20:42:27.499000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7h9",
-      "metadata": {
-        "magnitude": 4.3,
-        "depth_km": 188.006
-      }
-    },
-    {
-      "id": "usgs-aka2026zdpctg",
-      "type": "earthquake",
-      "title": "M 3.7 - 67 km N of Petersville, Alaska",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 63.102,
-      "longitude": -150.75,
-      "observed_at": "2026-12-20T20:41:07.658000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdpctg",
-      "metadata": {
-        "magnitude": 3.7,
-        "depth_km": 119.8
-      }
-    },
-    {
-      "id": "usgs-aka2026zdoqhs",
-      "type": "earthquake",
-      "title": "M 1.8 - 19 km NW of Happy Valley, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 60.046,
-      "longitude": -152.024,
-      "observed_at": "2026-12-20T20:26:46.622000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdoqhs",
-      "metadata": {
-        "magnitude": 1.8,
-        "depth_km": 75.4
-      }
-    },
-    {
-      "id": "usgs-hv75087227",
-      "type": "earthquake",
-      "title": "M 2.6 - 79 km WNW of Kalaoa, Hawaii",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 19.9643325805664,
-      "longitude": -156.697998046875,
-      "observed_at": "2026-12-20T20:26:09.400000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087227",
-      "metadata": {
-        "magnitude": 2.59,
-        "depth_km": 1.12000000476837
-      }
-    },
-    {
-      "id": "usgs-aka2026zdomiz",
-      "type": "earthquake",
-      "title": "M 0.9 - 81 km NNW of Karluk, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 58.255,
-      "longitude": -154.929,
-      "observed_at": "2026-12-20T20:22:13.371000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdomiz",
-      "metadata": {
-        "magnitude": 0.9,
-        "depth_km": 5
-      }
-    },
-    {
-      "id": "usgs-aka2026zdofud",
-      "type": "earthquake",
-      "title": "M 0.7 - 82 km NNW of Karluk, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 58.189,
-      "longitude": -155.208,
-      "observed_at": "2026-12-20T20:14:38.014000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdofud",
-      "metadata": {
-        "magnitude": 0.7,
-        "depth_km": 5
-      }
-    },
-    {
-      "id": "usgs-aka2026zdocdf",
-      "type": "earthquake",
-      "title": "M 1.7 - 112 km NW of Yakutat, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 60.279,
-      "longitude": -141.119,
-      "observed_at": "2026-12-20T20:10:24.950000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdocdf",
-      "metadata": {
-        "magnitude": 1.7,
-        "depth_km": 30.7
-      }
-    },
-    {
-      "id": "usgs-aka2026zdoado",
-      "type": "earthquake",
-      "title": "M 1.9 - 113 km NW of Yakutat, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 60.264,
-      "longitude": -141.164,
-      "observed_at": "2026-12-20T20:08:51.366000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdoado",
-      "metadata": {
-        "magnitude": 1.9,
-        "depth_km": 5.1
-      }
-    },
-    {
-      "id": "usgs-nc75481296",
-      "type": "earthquake",
-      "title": "M 0.9 - 6 km NW of The Geysers, CA",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 38.8185005187988,
-      "longitude": -122.802833557129,
-      "observed_at": "2026-12-20T19:52:33.180000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481296",
-      "metadata": {
-        "magnitude": 0.93,
-        "depth_km": 1.74000000953674
-      }
-    },
-    {
-      "id": "usgs-uu80168086",
-      "type": "earthquake",
-      "title": "M 2.0 - 7 km NE of Fredonia, Arizona",
-      "severity": "low",
-      "status": "reviewed",
-      "latitude": 36.9816666666667,
-      "longitude": -112.461,
-      "observed_at": "2026-12-20T19:47:29.120000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168086",
-      "metadata": {
-        "magnitude": 2.02,
-        "depth_km": 17.43
-      }
-    },
-    {
-      "id": "usgs-aka2026zdmyng",
-      "type": "earthquake",
-      "title": "M 1.8 - 46 km N of Petersville, Alaska",
-      "severity": "low",
-      "status": "automatic",
-      "latitude": 62.915,
-      "longitude": -150.863,
-      "observed_at": "2026-12-20T19:36:15.733000Z",
-      "source": "USGS",
-      "source_url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdmyng",
-      "metadata": {
-        "magnitude": 1.8,
-        "depth_km": 104.1
+        "category": "Wildfires"
       }
     },
     {
@@ -3500,28 +3746,6 @@
       "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27300",
       "metadata": {
         "category": "Wildfires"
-      }
-    },
-    {
-      "id": "eonet-EONET_27088",
-      "type": "storm",
-      "title": "Tropical Cyclone Yani",
-      "severity": "moderate",
-      "status": "open",
-      "latitude": -10.5,
-      "longitude": -165.7,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -165.7,
-          -10.5
-        ]
-      },
-      "observed_at": "2026-12-16T18:00:00Z",
-      "source": "NASA EONET",
-      "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27088",
-      "metadata": {
-        "category": "Severe Storms"
       }
     },
     {
@@ -3698,28 +3922,6 @@
       "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_27008",
       "metadata": {
         "category": "Wildfires"
-      }
-    },
-    {
-      "id": "eonet-EONET_26869",
-      "type": "storm",
-      "title": "Tropical Cyclone Bertrand",
-      "severity": "moderate",
-      "status": "open",
-      "latitude": -21.4,
-      "longitude": 68,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          68,
-          -21.4
-        ]
-      },
-      "observed_at": "2026-12-16T12:00:00Z",
-      "source": "NASA EONET",
-      "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_26869",
-      "metadata": {
-        "category": "Severe Storms"
       }
     },
     {
@@ -14410,6 +14612,28 @@
       "observed_at": "2026-06-22T18:49:00Z",
       "source": "NASA EONET",
       "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_21025",
+      "metadata": {
+        "category": "Wildfires"
+      }
+    },
+    {
+      "id": "eonet-EONET_21028",
+      "type": "fire",
+      "title": "Wildfire Sacaton, Catron, New Mexico",
+      "severity": "moderate",
+      "status": "open",
+      "latitude": 33.274833,
+      "longitude": -108.6735,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.6735,
+          33.274833
+        ]
+      },
+      "observed_at": "2026-06-22T11:22:00Z",
+      "source": "NASA EONET",
+      "source_url": "https://eonet.gsfc.nasa.gov/api/v3/events/EONET_21028",
       "metadata": {
         "category": "Wildfires"
       }
